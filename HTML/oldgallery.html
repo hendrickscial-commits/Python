@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="./CSS/style3.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <header class="gallery-header">
+  <h1>Seeing through the lens.</h1>
+  <p>View and explore the wonderful world of art and culture through the lens of another.</p>
+  <div class="filter-nav">
+    <button class="filter-btn active" data-target="all">All</button>
+    <button class="filter-btn" data-target="landscapes">Landscapes</button>
+    <button class="filter-btn" data-target="portraits">Portraits</button>
+    <button class="filter-btn" data-target="architecture">Architecture</button>
+  </div>
+  </header>
+  
+  <main class="gallery-container">
+    <div class="gallery-grid" id="gallerygrid">
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://media-gadventures.global.ssl.fastly.net/media-server/dynamic/blogs/posts/daniels/2015/04/4-scottish_highlands_matt_tilghman_final.jpg" alt="Mountain River" border="0">
+          <div class="card-overlay">
+          <p class="overlay-desc">An ever-flowing water stream running through the mountains.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Mountain River</h3>
+            <span class="category-tag">Landscapes</span>
+          </div>       
+        </div>
+      </div>
+    </div>
+    
+    <div class="gallery-grid" id="gallerygrid">
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://eyesofodysseus.wordpress.com/wp-content/uploads/2013/04/realm-of-flowers.jpg" alt="Flower Field" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A bright and beautiful field of yellow flowers.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Flower Field</h3>
+            <span class="category-tag">Landscapes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="landscapes">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.adorama.com/alc/wp-content/uploads/2018/11/landscape-photography-tips-yosemite-valley-feature.jpg" alt="Forrest River" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">Calming tranquil waters flowing through the forrest.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Forrest River</h3>
+            <span class="category-tag">Landscapes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="landscapes">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.getaway.co.za/wp-content/uploads/2026/02/pexels-michael-schlierf-757699958-32341372-1024x683.webp" alt="Desert" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">Glowing orange sunlight reflecting against the golden coloured sand.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Desert</h3>
+            <span class="category-tag">Landscapes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gallery-card" data-category="portraits">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51407/french-woman-portrait.jpg" alt="Painted Woman" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A canvas painted art work illustrating a normal Sunday tea break.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">French Woman</h3>
+            <span class="category-tag">Portraits</span>
+          </div>
+        </div>
+      </div>
+    </div>    
+    
+    <div class="gallery-card" data-category="portraits">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51930/geisha-in-red-with-floral-silence.jpg" alt="Geisha in red" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A water painting capturing the life of a Geisha.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Geisha in Red with Floral Silence</h3>
+            <span class="category-tag">Portraits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="portraits">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51938/woman-with-flowers-in-her-hair-on-blue-background.jpg" alt="Woman with flowers" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A canvas painting showing a woman with flowers in her hair.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Woman with Flowers in her hair</h3>
+            <span class="category-tag">Portraits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gallery-card" data-category="portraits">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/52061/gentle-glow.jpg" alt="Gentle glow" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A painting depicting many emotions</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Gentle Glow</h3>
+            <span class="category-tag">Portraits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="architecture">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://media.architecturaldigest.com/photos/56cf2b9e5f9912222d128206/master/w_2048%2Cc_limit/milan-architectural-landmarks-01.jpg" alt="Duomo di Milano" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">A Gothic masterpiece in the heart of Milan,Italy.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Duomo di Milano</h3>
+            <span class="category-tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-card" data-category="architecture">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://structurescentre.com/wp-content/uploads/2024/09/historic-building.jpeg" alt="Rome colosseum" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">In the centre of the city of Rome,Italy.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">The Colosseum</h3>
+            <span class="category-tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+    <div class="gallery-card" data-category="architecture">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/960px-All_Gizah_Pyramids.jpg" alt="Pyramid" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">The Great Pyramid of Giza</h3>
+            <span class="category-tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="gallery-card" data-category="architecture">
+      <div class="gallery-grid" id="gallerygrid">
+        <div class="card-media">
+          <img src="https://www.indiatodaygroup.com/7wonders/Taj.jpg" alt="Taj" border="0">
+          <div class="card-overlay">
+            <p class="overlay-desc">The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India.</p>
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">Taj Mahal</h3>
+            <span class="category-tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  </main>
+</body>
+</html>

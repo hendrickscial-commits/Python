@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tech Blog</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  
+  <nav class="Navigation Bar">
+    <div class="nav-bar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#articles">Articles</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <header>
+    <h1>My Tech Blog</h1>
+  </header>
+  <main class="container">
+    <h1>My Tech Blog</h1>
+    <article class="post">
+      <h2>Tailwind CSS v4 in 2026—Fastest Styling Yet</h2>
+      <p class="meta">Published: May 6, 2026 | Author: TechMaven</p>
+      <p>It’s 2026, and I still remember the days of fighting specificity wars in 1,000-line CSS files. Honestly? I don't miss them. Tailwind CSS has been my go-to for rapid prototyping for years, but with the stable release of Tailwind CSS v4, the game has changed entirely.What's New & Why It MattersTailwind v4 is not just an update; it's a rewrite. The most significant change is that the engine is now built in Rust (the Oxide engine), making build times incredibly fast. I timed it on my last project—5x faster rebuilds than v3.Here are the top three reasons to love v4:CSS-First Configuration: You no longer need a massive tailwind.config.js file. Customizing your theme—colors, fonts, spacing—is now done directly in your CSS using @theme directives.Built-in OKLCH Colors: v4 defaults to OKLCH, offering more vibrant, uniform colors that are easier to customize.Rust-Powered Speed: The performance improvements mean no more waiting 30 seconds for HMR (Hot Module Replacement) to update your styling.My ExperienceAs I've tried React 19 for 30 days, I paired it with Tailwind v4, and it felt luxurious. The "HTML bloat" complaint is still valid, but the development speed outweighs the readability issues, especially when working on a comprehensive Tailwind CSS guide for a new project.Final Verdict: If you are building for speed, consistent design systems, and component-based frameworks, Tailwind v4 is unmatched in 2026.</p>
+    </article>
+    <article class="post">
+      <h2>React 19—The Era of "Less Boilerplate"</h2>
+      <p class="meta">Published: May 6, 2026 | Author: TechMaven</p>
+      <p>I’ve been using React since 2018, and I’ll be honest—I was getting tired of useEffect and manual loading states. React 19, which went stable in late 2024, has finally matured enough for us to see its true impact in 2026. This isn’t a revolution; it’s a massive simplification of the userland.The "Actions" Paradigm ShiftThe biggest surprise of React 19 is Actions. The days of manual useState(false) for isLoading are over. With useActionState, handling form submissions, async state,  Key Highlights for 2026The React Compiler: Manual useMemo and useCallback are nearly obsolete. The React Compiler automatically optimizes rendering.use() Hook: This new primitive allows you to read promises or context conditionally, which makes over-engineered fetching logic look redundant.No More forwardRef: You can pass ref as a regular prop. Years of muscle memory, gone.The VerdictReact 19 rewards patience. Early adoption felt unfamiliar, but by week three of migrating a client project, I was churning fewer lines of code to achieve more. React 19 features developers should know focus on performance, and they deliver.Final Verdict: React 19 is the most practical release in years. It catches up to what the community has been doing for a while.</p>
+    </article>
+  </main>
+</body>
+</html>

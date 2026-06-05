@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Document Title</title>
+  <link rel="stylesheet" href="./CSS/style1.css">
+</head>
+<body>
+  <header>
+    <h1>Get in Touch</h1>
+    <p>Schedule an appoint with us!</p>
+  </header>
+  <main class="container">
+    <section class="form-section">
+      <h2>Contact us</h2>
+      <form action="#">
+        <div class="form-group">
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Your Name" required><br><br>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="Your Email" required><br><br>
+        </div>
+        <div class="form-group">
+          <label for="number">Number</label><br>
+          <input type="number" id="number" name="number" placeholder="Your Cell Number" required><br><br>
+        </div>
+        <label for="subject">Choose an Option:</label><br>
+        <select id="subject" name="subject">
+          <option value="select">---Select---</option>
+          <option value="book">Book an Appointment</option>
+          <option value="general">General Inquiry</option>
+          <option value="feedback">Feedback</option>
+          <option value="customer">Customer Care</option>
+          <option value="other">Other</option>
+        </select><br><br>
+        <label for="message">Your Message</label><br>
+        <textarea id="message" name="name" rows="8" cols="54">
+          Enter your message here...
+        </textarea><br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+    <section class="schedule-section">
+      <h2>Available Appointment Times</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Morning Slot</th>
+            <th>Afternoon Slot</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>10:00 AM</td>
+            <td>03:00 PM</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>09:00 AM</td>
+            <td>05:00 PM</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>11:00 AM</td>
+            <td>04:00 PM</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+            <td>09:00 AM</td>
+            <td>03:00 PM</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>11:00 AM</td>
+            <td>03:00 PM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

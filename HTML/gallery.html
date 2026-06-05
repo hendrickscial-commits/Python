@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="./CSS/style3.css">
+</head>
+<body>
+  <header class="gallery-header">
+    <h1>Seeing through the lens</h1>
+    <p>View and explore the wonderful world of art and culture through the lens of another.</p>
+    
+    <div class="filter-nav">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="landscapes">Landscapes</button>
+      <button class="filter-btn" data-filter="portraits">Portraits</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+    </div>
+  </header>
+  
+  <main class="gallery-container">
+    <div class="gallery-grid">
+      
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://media-gadventures.global.ssl.fastly.net/media-server/dynamic/blogs/posts/daniels/2015/04/4-scottish_highlands_matt_tilghman_final.jpg" alt="Mountain River">
+          <div class="card-overlay">
+            <p class="overlay-desc">An ever-flowing water stream running through the mountains.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Mountain River</h3>
+          <span class="category-tag">Landscapes</span>
+        </div>       
+      </div>
+
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://eyesofodysseus.wordpress.com/wp-content/uploads/2013/04/realm-of-flowers.jpg" alt="Flower Field">
+          <div class="card-overlay">
+            <p class="overlay-desc">A bright and beautiful field of yellow flowers.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Flower Field</h3>
+          <span class="category-tag">Landscapes</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://www.adorama.com/alc/wp-content/uploads/2018/11/landscape-photography-tips-yosemite-valley-feature.jpg" alt="Forest River">
+          <div class="card-overlay">
+            <p class="overlay-desc">Calming tranquil waters flowing through the forest.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Forest River</h3>
+          <span class="category-tag">Landscapes</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="landscapes">
+        <div class="card-media">
+          <img src="https://www.getaway.co.za/wp-content/uploads/2026/02/pexels-michael-schlierf-757699958-32341372-1024x683.webp" alt="Desert">
+          <div class="card-overlay">
+            <p class="overlay-desc">Glowing orange sunlight reflecting against the golden sand.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Desert Dunes</h3>
+          <span class="category-tag">Landscapes</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="portraits">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51407/french-woman-portrait.jpg" alt="Portrait 1">
+          <div class="card-overlay">
+            <p class="overlay-desc">A canvas painted artwork illustrating a quiet moment.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Quiet Reflection</h3>
+          <span class="category-tag">Portraits</span>
+        </div>
+      </div>    
+    
+      <div class="gallery-card" data-category="portraits">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51930/geisha-in-red-with-floral-silence.jpg" alt="Portrait 2">
+          <div class="card-overlay">
+            <p class="overlay-desc">Capturing emotion and expression in natural light.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Natural Light</h3>
+          <span class="category-tag">Portraits</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="portraits">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/51938/woman-with-flowers-in-her-hair-on-blue-background.jpg" alt="Portrait 3">
+          <div class="card-overlay">
+            <p class="overlay-desc">A study of color and texture in portraiture.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Color Study</h3>
+          <span class="category-tag">Portraits</span>
+        </div>
+      </div>
+    
+      <div class="gallery-card" data-category="portraits">
+        <div class="card-media">
+          <img src="https://www.pastelbrush.com/52061/gentle-glow.jpg" alt="Portrait 4">
+          <div class="card-overlay">
+            <p class="overlay-desc">A painting depicting many emotions in a single glance.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Gentle Glow</h3>
+          <span class="category-tag">Portraits</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="architecture">
+        <div class="card-media">
+          <img src="https://media.architecturaldigest.com/photos/56cf2b9e5f9912222d128206/master/w_2048%2Cc_limit/milan-architectural-landmarks-01.jpg" alt="Duomo di Milano">
+          <div class="card-overlay">
+            <p class="overlay-desc">A Gothic masterpiece in the heart of Milan, Italy.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Duomo di Milano</h3>
+          <span class="category-tag">Architecture</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="architecture">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800" alt="Colosseum">
+          <div class="card-overlay">
+            <p class="overlay-desc">In the centre of the city of Rome, Italy.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">The Colosseum</h3>
+          <span class="category-tag">Architecture</span>
+        </div>
+      </div>
+   
+      <div class="gallery-card" data-category="architecture">
+        <div class="card-media">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/960px-All_Gizah_Pyramids.jpg" alt="Pyramid" border="0">
+          <div class="card-overlay" alt="Pyramid">
+            <p class="overlay-desc">The Great Pyramid of Giza, one of the Seven Wonders.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Great Pyramid of Giza</h3>
+          <span class="category-tag">Architecture</span>
+        </div>
+      </div>
+    
+      <div class="gallery-card" data-category="architecture">
+        <div class="card-media">
+          <img src="https://www.indiatodaygroup.com/7wonders/Taj.jpg" alt="Taj Mahal">
+          <div class="card-overlay" alt="Taj">
+            <p class="overlay-desc">An ivory-white marble mausoleum in Agra, India.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 class="card-title">Taj Mahal</h3>
+          <span class="category-tag">Architecture</span>
+        </div>
+      </div>
+  
+    </div>
+  </main>
+  
+</body>
+</html>
